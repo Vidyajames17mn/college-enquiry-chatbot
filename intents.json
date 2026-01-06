@@ -1,0 +1,128 @@
+{
+  "intents": [
+    {
+      "tag": "admission",
+      "patterns": [
+        "admission",
+        "admission process",
+        "how to apply",
+        "join college",
+        "application form"
+      ],
+      "responses": [
+        "Admissions start in June. Students can apply online through the official college website."
+      ]
+    },
+    {
+      "tag": "fees",
+      "patterns": [
+        "fees",
+        "fee structure",
+        "college fees",
+        "how much is the fee",
+        "cost"
+      ],
+      "responses": [
+        "The annual fee varies by course and ranges from ₹60,000 to ₹1,20,000."
+      ]
+    },
+    {
+      "tag": "courses",
+      "patterns": [
+        "courses",
+        "programs",
+        "departments",
+        "what courses are offered",
+        "branches"
+      ],
+      "responses": [
+        "The college offers Engineering, Management, Science, and Computer Applications programs."
+      ]
+    },
+    {
+      "tag": "eligibility",
+      "patterns": [
+        "eligibility",
+        "eligibility criteria",
+        "who can apply",
+        "minimum qualification"
+      ],
+      "responses": [
+        "Candidates must have completed 10+2 with the required subjects as per course guidelines."
+      ]
+    },
+    {
+      "tag": "hostel",
+      "patterns": [
+        "hostel",
+        "hostel facility",
+        "is hostel available",
+        "college hostel"
+      ],
+      "responses": [
+        "Yes, separate hostel facilities are available for boys and girls with basic amenities."
+      ]
+    },
+    {
+      "tag": "placement",
+      "patterns": [
+        "placements",
+        "placement details",
+        "companies visiting",
+        "job opportunities"
+      ],
+      "responses": [
+        "The college has an active placement cell with companies from IT, core engineering, and management sectors."
+      ]
+    },
+    {
+      "tag": "timings",
+      "patterns": [
+        "college timings",
+        "working hours",
+        "class timings",
+        "college time"
+      ],
+      "responses": [
+        "College working hours are from 9:00 AM to 4:30 PM, Monday to Friday."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "contact",
+        "contact details",
+        "phone number",
+        "email",
+        "address"
+      ],
+      "responses": [
+        "You can contact the college office via phone or email mentioned on the official website."
+      ]
+    },
+    {
+      "tag": "library",
+      "patterns": [
+        "library",
+        "library facility",
+        "books",
+        "digital library"
+      ],
+      "responses": [
+        "The college has a well-equipped library with digital and physical resources for students."
+      ]
+    },
+    {
+      "tag": "canteen",
+      "patterns": [
+        "canteen",
+        "food",
+        "cafeteria",
+        "college food"
+      ],
+      "responses": [
+        "The college has a hygienic canteen that provides affordable meals and refreshments."
+      ]
+    }
+  ]
+}
